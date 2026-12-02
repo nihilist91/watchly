@@ -94,6 +94,9 @@
         "asyncRoutes": {
           "web": true
         }
+      },
+      "eas": {
+        "projectId": "0e093939-80f6-4b48-8f9b-0ef1813852fc"
       }
     },
     "owner": "nihilist91"
